@@ -19,6 +19,7 @@ Base graphics class
 class DisplayObject(Sprite):
 	def __init__(self, pos, clickable, image=None):
 		Sprite.__init__(self)
+		self._layer = 0
 		self.active = True
 		self.x = pos[0]
 		self.y = pos[1]

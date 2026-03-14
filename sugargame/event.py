@@ -129,7 +129,7 @@ class Translator(object):
         
     def _keymods(self):
         mod = 0
-        for key_val, mod_val in self.mod_map.iteritems():
+        for key_val, mod_val in self.mod_map.items():
             mod |= self.__keystate[key_val] and mod_val
         return mod
         
@@ -150,7 +150,7 @@ class Translator(object):
             # view source request, specially handled...
             self._mainwindow.view_source()
         else:
-            print 'Key %s unrecognized' % key
+            print('Key %s unrecognized' % key)
             
         if keycode is not None:
             if type == pygame.KEYDOWN:
@@ -236,9 +236,9 @@ class Translator(object):
     def _post(self, evt):
         try:
             pygame.event.post(evt)
-        except pygame.error, e:
+        except pygame.error as e:
             if str(e) == 'Event queue full':
-                print "Event queue full!"
+                print("Event queue full!")
                 pass
             else:
                 raise e

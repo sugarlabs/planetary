@@ -55,7 +55,7 @@ class Screen(object):
 			# update only things that changed
 			changedSprites = self.sprites.copy()
 			for key in self.sprites:
-				if self.oldSprites.has_key(key):
+				if key in self.oldSprites:
 					if self.sprites[key].hash() == self.oldSprites[key]:
 						del changedSprites[key]
 			return changedSprites
