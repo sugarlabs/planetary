@@ -6,6 +6,8 @@ Solar system game for the XO PC. Teaches kids about the arrangment of the solar 
 ###Requirements
 	Python 2.7
 	Pygame
+	PyGObject (gi)
+	GTK3
 
 How to Run
 =========
@@ -15,6 +17,7 @@ There are multiple ways to play Planetary. The game can be played as a standalon
 ###Running as Pygame App
 This game can be played as a desktop application. As long as python and pygame are installed, simply run Planetary.py to play and test. Please note, this method does NOT use any XO or sugargame components.
 
+Note: running the game outside the Sugar environment may require additional dependencies such as PyGObject (gi) and GTK.
 
 ###Running on an XO
 Get a flash drive (or USB volume of your choice), copy the Planetary-#.xo file into the root. Then, plug the drive into XO, and go to the journal. After a second or two, a small flash drive icon will appear in the lower left corner. Click this icon, and you will be presented with a file list. Simply click on the Planetary-#.xo file, and it will install and run.
